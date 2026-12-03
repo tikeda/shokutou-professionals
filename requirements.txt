@@ -1,0 +1,4 @@
+# 絵の変換（tools/convert.py ほか）と、エミュレーターでの検証（tools/*_check.py）に使う。確かめた版
+pyboy==2.7.0
+pillow==12.3.0
+numpy==2.5.5

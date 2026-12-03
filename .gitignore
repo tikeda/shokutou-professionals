@@ -1,0 +1,8 @@
+build/
+.venv/
+__pycache__/
+# 制作の途中で見比べる画像と、検証が書き出す画面。手元にだけ置く
+review/
+# 案の画像を描くスクリプト（出力は review/）。手元にだけ置く
+tools/concepts*.py
+.DS_Store
